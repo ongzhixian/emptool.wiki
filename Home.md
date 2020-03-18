@@ -1,3 +1,15 @@
-Welcome to the emptool wiki!
+# Emptool
 
-Another attempt to develop the project using .NET Core running on Azure.
+[[Contents|Contents]]
+
+* Authentication
+* Cryptography
+
+[[About|About]]
+
+
+# [[Fun reads|FunReads]]
+
+[Pascal's mugging](pdfs/pascal.pdf "Pascal's mugging PDF")
+
+[[/images/blur.jpg|Blur image]]
